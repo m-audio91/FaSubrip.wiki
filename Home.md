@@ -8,6 +8,3 @@ MacOS Sierra
 
 Winsows 10  
 ![FaSubrip Windows 10](https://github.com/m-audio91/FaSubrip/raw/master/extra/screenshots/fasubrip-win10.gif)  
-
-Linux Xubuntu  
-![FaSubrip Linux Xubuntu](https://github.com/m-audio91/FaSubrip/raw/master/extra/screenshots/fasubrip-xubuntu.gif)
